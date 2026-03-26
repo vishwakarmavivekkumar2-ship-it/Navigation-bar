@@ -1,0 +1,60 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+}
+
+/* Navbar */
+nav {
+  background-color: #0f172a;
+  padding: 15px 30px;
+  display: flex;
+  gap: 25px;
+}
+
+/* Links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Page content */
+.container {
+  text-align: center;
+  padding: 50px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 30px;
+  width: 60%;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+p {
+  font-size: 18px;
+  color: #555;
+}
